@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "author": "Anonymous maker",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-breadboard-mini", "id": "bb1", "top": -49.4, "left": 324, "attrs": {} },
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": -57, "left": -0.6, "attrs": {} },
+    {
+      "type": "wokwi-photoresistor-sensor",
+      "id": "ldr1",
+      "top": 121.7,
+      "left": 263.5,
+      "rotate": 270,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led1",
+      "top": -80.4,
+      "left": 397.4,
+      "attrs": { "color": "limegreen" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led2",
+      "top": -80.4,
+      "left": 359,
+      "attrs": { "color": "yellow" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led3",
+      "top": -80.4,
+      "left": 320.6,
+      "attrs": { "color": "red" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r1",
+      "top": -34.15,
+      "left": 286.6,
+      "rotate": 180,
+      "attrs": { "value": "1000" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r2",
+      "top": -24.55,
+      "left": 325,
+      "rotate": 180,
+      "attrs": { "value": "1000" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r3",
+      "top": -14.95,
+      "left": 363.4,
+      "rotate": 180,
+      "attrs": { "value": "1000" }
+    },
+    {
+      "type": "wokwi-buzzer",
+      "id": "bz1",
+      "top": 67.2,
+      "left": 422.4,
+      "rotate": 180,
+      "attrs": { "volume": "0.1" }
+    }
+  ],
+  "connections": [
+    [ "led3:A", "bb1:2t.a", "", [ "$bb" ] ],
+    [ "led3:C", "bb1:1t.a", "", [ "$bb" ] ],
+    [ "led1:A", "bb1:10t.a", "", [ "$bb" ] ],
+    [ "led1:C", "bb1:9t.a", "", [ "$bb" ] ],
+    [ "led2:A", "bb1:6t.a", "", [ "$bb" ] ],
+    [ "led2:C", "bb1:5t.a", "", [ "$bb" ] ],
+    [ "ldr1:VCC", "bb1:1b.j", "", [ "$bb" ] ],
+    [ "ldr1:GND", "bb1:2b.j", "", [ "$bb" ] ],
+    [ "ldr1:DO", "bb1:3b.j", "", [ "$bb" ] ],
+    [ "ldr1:AO", "bb1:4b.j", "", [ "$bb" ] ],
+    [ "uno:5V", "bb1:1b.f", "orange", [ "v0" ] ],
+    [ "uno:GND.2", "bb1:2b.g", "black", [ "v0" ] ],
+    [ "uno:A0", "bb1:4b.h", "blue", [ "v0" ] ],
+    [ "uno:GND.1", "bb1:1t.e", "black", [ "v0" ] ],
+    [ "uno:GND.1", "bb1:5t.e", "black", [ "v0" ] ],
+    [ "uno:GND.1", "bb1:9t.e", "black", [ "v0" ] ],
+    [ "r1:1", "bb1:2t.b", "", [ "$bb" ] ],
+    [ "r2:1", "bb1:6t.c", "", [ "$bb" ] ],
+    [ "r3:1", "bb1:10t.d", "", [ "$bb" ] ],
+    [ "r3:2", "bb1:4t.d", "", [ "$bb" ] ],
+    [ "uno:2", "r3:2", "green", [ "v0" ] ],
+    [ "uno:3", "r2:2", "gold", [ "v0" ] ],
+    [ "uno:4", "r1:2", "red", [ "v0" ] ],
+    [ "bz1:1", "bb1:15b.j", "", [ "$bb" ] ],
+    [ "bz1:2", "bb1:14b.j", "", [ "$bb" ] ],
+    [ "bb1:2b.g", "bb1:15b.g", "black", [ "v0" ] ],
+    [ "uno:8", "bb1:14b.i", "orange", [ "v-57.6", "h0.4" ] ]
+  ],
+  "dependencies": {}
+}
